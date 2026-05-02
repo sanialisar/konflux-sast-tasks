@@ -272,7 +272,7 @@ spec:
       value: $(params.image-url)
     - name: IMAGE_DIGEST
       value: $(params.image-digest)
-    image: quay.io/konflux-ci/oras:latest@sha256:da693a7dcbadafc9f4422ae6600b41b2847944f7f14c5622827d6f58c727cf08
+    image: quay.io/konflux-ci/oras:latest@sha256:a7ca4ea2d07a469249dc2345883e94ce38379e296bdb81054264edd1312cc4be
     name: upload
     script: |
       #!/usr/bin/env bash
