@@ -1,8 +1,7 @@
 #!/bin/bash
 
 echo "Removing computeResources for task: $1"
-yq -i eval '.spec.steps[0].computeResources = {}' $1
-yq -i eval '.spec.steps[1].computeResources = {}' $1
+yq -i eval '.spec.steps[].computeResources = {}' $1
 
 if [ -z "${TEST_SNYK_TOKEN}" ]; then
   echo "TEST_SNYK_TOKEN env variable not defined"
